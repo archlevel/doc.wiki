@@ -7,13 +7,13 @@
 ## P4
 熟练使用 Java 实现业务需求。
 
-熟悉 Java环境的搭建，会使用 Maven 或 Ant 简单的管理项目。
+熟悉 Java环境的搭建，会使用 Maven 简单的管理项目。
 
 熟悉 JDK 基础库，Apache Commons，Guava 的使用。熟悉 SLF4j Log4j/Logback。熟悉Jackson处理json，熟悉JAXB处理XML
 
 熟悉 Servlet 标准，了解 Tomcat/Jetty 的使用。
 
-熟悉 Spring， MyBatis/JPA/Hibernate，Struts 2/Spring MVC，JSP/Velocity/Freemarker 的使用。
+熟悉 Spring， MyBatis/JPA/Hibernate，Spring MVC，JSP/Velocity/Freemarker 的使用。
 
 了解基本的线程安全问题。熟悉面向对象的编程方法，理解网站应用的 MVC 软件架构模式，能够在恰当的位置编写恰当的代码。编写代码遵守公司的开发规范，例如 Java 的代码风格规范。
 
@@ -42,16 +42,16 @@
 * LB：Nginx
 * Web Cache：Varnished
 * App Server：Tomcat, Jetty
-* SOLR Cloud
+* ES Cloud
 * Data Cache: Memcached、Redis
 * MySQL Groups
-* RabbitMQ
+* kafka
 
 能够通过内部工具（例如 Knowing）了解业务程序的运行情况。
 
 ## P6
 
-了解各个业界常用的 Java 框架的优缺点，合理改进公司内部的 Java 框架。能够对 Spring /Struts 2/MyBatis 等第三方框架开发扩展，满足自己的业务需求。
+了解各个业界常用的 Java 框架的优缺点，合理改进公司内部的 Java 框架。能够对 Spring/MyBatis 等第三方框架开发扩展，满足自己的业务需求。
 
 熟悉 JVM，熟悉 GC 的原理，会使用常用的 JVM 启动参数，能够熟练的在代码中避免严重影响 GC 性能的编码方式，能够适用 jps/jstack/jmap 简单的分析JVM的情况
 
