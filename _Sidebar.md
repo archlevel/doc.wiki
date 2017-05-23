@@ -16,3 +16,4 @@
 - [[QA|S-3-QA]]
 - [[Teamwork|S-4-Teamwork]]
 - [[Achievement|S-5-Achievement]]
+- [[Promotion|Promotion-Process]]
